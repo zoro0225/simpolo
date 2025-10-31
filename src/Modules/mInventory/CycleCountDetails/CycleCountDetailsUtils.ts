@@ -1,0 +1,91 @@
+export interface IKeyValueData {
+    key: number,
+    value: string
+}
+export interface IDropDown {
+    key: number,
+    value: string,
+    days:number
+
+}
+export interface ICycleCountDetails {
+    loading: boolean;
+    visible: boolean;
+    sticky_show: boolean,
+    sticky_message: string,
+    sticky_type: string,
+    sticky_title: string,
+    AccountDropdownData:IKeyValueData[],
+    WHDropdownData:IKeyValueData[],
+    ZoneDropdownData:IKeyValueData[],
+    CCTypeDropdownData:IKeyValueData[],
+    FrequencyDropdownData:IKeyValueData[],
+    CCEntityDropdownData:IKeyValueData[],
+    UserDropdownData:IKeyValueData[],
+    FromRackDropdownData:IKeyValueData[],
+    ToRackDropdownData:IKeyValueData[],
+    FromColumnDropdownData:IKeyValueData[],
+    ToColumnDropdownData:IKeyValueData[],
+    FromLevelDropdownData:IKeyValueData[],
+    SKUDropdownData:IKeyValueData[],
+    ToLevelDropdownData:IKeyValueData[],
+    AccountID:number,
+    CCM_MST_Freequency_ID: number,
+    FreequencyName: string,
+    CCM_MST_CycleCount_ID: number,
+    CycleCountName: string,
+    WarehouseID: number,
+    WHCode: string,
+    AM_MST_Account_ID: number,
+    Account: string,
+    ZoneId: number,
+    ZoneCode: string,
+    ZoneName: string,
+    AccountCycleCountName: string,
+    CycleCountDuration: string,
+    ValidThru: string,
+    ValidFrom: string,
+    Remarks: string,
+    IsActive: number,
+    Active:number,
+    UserID: number,
+    FirstName: string,
+    Entity_ID:number,
+    NewCCM_CNF_AccountCycleCountDetail_ID:number,
+    CCM_MST_CycleCountEntity_ID: number,
+    IsBlindCycleCount: number,
+    CycleCountEntityName: string,
+    LocationRackID: number,
+    LocationRack: string,
+    LocationColumnID: number,
+    LocationColumn: string,
+    LocationLevelID: number,
+    LocationLevel: string,
+    FromRackID: number,
+    FromLocationRack: string,
+    FromColumnID: number,
+    FromLocationColumn: string,
+    FromLevelID: number,
+    FromLocationLevel: string,
+    ToRackID: number,
+    ToLocationRack: string,
+    ToColumnID:number,
+    ToLocationColumn: string,
+    ToLevelID: number,
+    ToLocationLevel: string,
+    CCM_CNF_AccountCycleCountDetail_ID:number,
+    StatusName:string,
+    FrequenctDropdownList:IDropDown[],
+    maxCycleCountDays:number,
+    CycleTimeInDays:number,
+    date:string,
+    MCode:string,
+    MaterialMasterID:number,
+    ShipmentDate:string,
+    SVRemarks: string
+    DeleteConfirmationShow: boolean
+    ccid:number
+    id:number
+    DeleteMessage: string
+    DeleteMessageTitle:string
+}

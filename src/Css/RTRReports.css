@@ -1,0 +1,69 @@
+@media print{
+    @page {
+        size: A4 landscape;
+        overflow: hidden;
+        overflow:hidden;
+        size: auto;  
+        margin: 0mm;
+        margin-top: 0;
+          margin-bottom: 0;
+    }
+    .menu_link{
+        display:none;
+    }
+    .NavBar{
+        display:none;
+    }
+    .bottom{
+        display:none;
+    }
+    .Footer{
+        display:none;
+    }
+    .NavBar1{
+        background-color:rgb(27, 0, 0);
+        color:red;
+        overflow:hidden;
+        height:100%;
+        width:100%;
+    }
+    .NavBar2{
+    overflow:hidden;
+    }
+    .Row{
+        display:flex;
+        align-items: center;
+        justify-content:flex-end;
+        
+        width:100%;
+      }
+      .ant-menu-submenu-title{
+        display:none;
+        /* overflow:hidden; */
+    }  
+    .ant-menu-submenu .ant-menu-sub {
+        display:none;
+        /* overflow:hidden; */
+    }
+   /* input[type=checkbox], .check { display: none; }
+	input[type=checkbox]:checked .check { display: none; }
+    input[type=checkbox] .check { display: block; } */
+    .print {
+        display:block;
+    }
+    .noprint {
+        display:none;
+    }
+    
+}
+.logo1 img {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+}
+
+.Card_Print{
+    font-size: 15px !important;
+}
+
+

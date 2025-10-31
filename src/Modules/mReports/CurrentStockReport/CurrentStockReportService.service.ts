@@ -1,0 +1,26 @@
+import { SIMPOLO_END_POINT } from "../../../Auth/Api/Endpoint";
+import { Service } from "../../../common/axiosSetup";
+import { GetColumnOptionsEntityObject } from './CurrentStockReportUtils'
+
+export class CurrentStockReportService {
+    Service: Service;
+    constructor() {
+        this.Service = new Service();
+    }
+    
+    async getCurrentStockReportService (CurrentStockReportEntityObject:any) {
+        return await this.Service.post(SIMPOLO_END_POINT,'Inventory/GetCurrentStockReport',CurrentStockReportEntityObject)
+    }
+    async getCurrentStockReportServiceSKU(CurrentStockReportEntityObject: any) {
+        return await this.Service.post(SIMPOLO_END_POINT, 'Inventory/GetCurrentStockReportBySearch', CurrentStockReportEntityObject)
+    }
+    async GetColumnsWithMenuIDService (GetColumnOptionsEntityObject:GetColumnOptionsEntityObject) {
+        return await this.Service.post(SIMPOLO_END_POINT,'Inventory/GetColumns',GetColumnOptionsEntityObject)
+    }
+    async SetColumnOptionsService (ColumnOptionsEntityObject:any) {
+        return await this.Service.post(SIMPOLO_END_POINT,'Inventory/UpsertColumns',ColumnOptionsEntityObject)
+    }  
+    async PrintService (PrintServiceEntityObject:any) {
+        return await this.Service.post(SIMPOLO_END_POINT,'Orders/CurrentStock_PrintLabel',PrintServiceEntityObject)
+    }    
+}

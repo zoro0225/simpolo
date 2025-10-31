@@ -1,0 +1,21 @@
+<svg id="inbound" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22.72" height="22.553" viewBox="0 0 22.72 22.553">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_27" data-name="Rectangle 27" width="22.72" height="22.553" fill="none" stroke="#0cac8a" stroke-width="0.8"/>
+    </clipPath>
+  </defs>
+  <g id="Group_13" data-name="Group 13">
+    <g id="Group_12" data-name="Group 12" clip-path="url(#clip-path)">
+      <rect id="Rectangle_26" data-name="Rectangle 26" width="19.756" height="2.139" transform="translate(1.503 20.361)" fill="none" stroke="#0cac8a" stroke-miterlimit="10" stroke-width="0.8"/>
+      <path id="Path_43" data-name="Path 43" d="M21.184,128.945l-4.981.07-2.911-2.842-2.981,2.842-8.383-.089,3.18-2.871H21.184l3.191,2.89H21.184l.033,8.629" transform="translate(-1.792 -117.212)" fill="none" stroke="#0cac8a" stroke-miterlimit="10" stroke-width="0.8"/>
+    </g>
+  </g>
+  <line id="Line_16" data-name="Line 16" y1="11.4" x2="0.14" transform="translate(11.359 8.961)" fill="none" stroke="#0cac8a" stroke-miterlimit="10" stroke-width="0.8"/>
+  <line id="Line_17" data-name="Line 17" y1="8.615" transform="translate(3.235 11.747)" fill="none" stroke="#0cac8a" stroke-miterlimit="10" stroke-width="0.8"/>
+  <g id="Group_15" data-name="Group 15">
+    <g id="Group_14" data-name="Group 14" clip-path="url(#clip-path)">
+      <path id="Path_44" data-name="Path 44" d="M106.907.75V4.994h-1.675l3.381,3.3h1.564l3.347-3.3H111.84L111.772.75Z" transform="translate(-97.85 -0.697)" fill="none" stroke="#0cac8a" stroke-miterlimit="10" stroke-width="0.8"/>
+      <path id="Path_45" data-name="Path 45" d="M155.181.75V4.994h1.473l-3.227,3.3" transform="translate(-142.664 -0.697)" fill="none" stroke="#0cac8a" stroke-miterlimit="10" stroke-width="0.8"/>
+    </g>
+  </g>
+</svg>
